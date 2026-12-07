@@ -1,0 +1,22 @@
+{
+  "name": "schack",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Schack mot datorn – en minimalistisk webbapp (PWA) med Stockfish som motståndare.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "engine": "node scripts/copy-engine.mjs",
+    "dev": "npm run engine && vite",
+    "build": "npm run engine && tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0"
+  },
+  "devDependencies": {
+    "stockfish": "^19.0.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
